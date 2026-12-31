@@ -1,0 +1,37 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="176" rx="10" fill="#0d1117"/>
+  <rect width="860" height="176" rx="10" fill="url(#grid-dark)"/>
+  <rect width="860" height="176" rx="10" fill="url(#fade-dark)"/>
+  <rect x="0.5" y="0.5" width="859" height="175" rx="9.5" stroke="#21262d"/>
+
+  <!-- Subtle minimal signal / circuit trace on the right -->
+  <path d="M 590 112 L 642 112 L 658 76 L 676 132 L 694 94 L 710 112 L 774 112 L 792 88 L 814 88"
+        stroke="#30363d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 658 76 L 676 132 L 694 94"
+        stroke="#f0f6fc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  <circle cx="658" cy="76" r="2.5" fill="#f0f6fc" fill-opacity="0.85"/>
+  <circle cx="814" cy="88" r="2.5" fill="#8b949e"/>
+
+  <!-- Top metadata line -->
+  <circle cx="36" cy="36" r="3" fill="#f0f6fc" fill-opacity="0.85"/>
+  <text x="48" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.06em">~/0xnarasimha</text>
+  <text x="824" y="40" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.04em">CACHYOS · HYPRLAND</text>
+
+  <!-- Main identity -->
+  <text x="34" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.02em">Narasimha Reddy</text>
+  <text x="35" y="126" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Systems, Linux tooling &amp; AI / network security.</text>
+
+  <!-- Bottom subtle hairline tags -->
+  <text x="35" y="154" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">python · c · typescript · qml · raw sockets · agent security</text>
+</svg>
