@@ -1,37 +1,56 @@
-<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="252" viewBox="0 0 860 252" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eaeef2" stroke-width="1"/>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#eaeef2" stroke-width="1"/>
     </pattern>
     <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
     </linearGradient>
   </defs>
 
-  <rect width="860" height="176" rx="10" fill="#ffffff"/>
-  <rect width="860" height="176" rx="10" fill="url(#grid-light)"/>
-  <rect width="860" height="176" rx="10" fill="url(#fade-light)"/>
-  <rect x="0.5" y="0.5" width="859" height="175" rx="9.5" stroke="#d0d7de"/>
+  <rect width="860" height="252" rx="12" fill="#ffffff"/>
+  <rect width="860" height="252" rx="12" fill="url(#grid-light)"/>
+  <rect width="860" height="252" rx="12" fill="url(#fade-light)"/>
+  <rect x="0.5" y="0.5" width="859" height="251" rx="11.5" stroke="#d0d7de"/>
 
-  <!-- Subtle minimal signal / circuit trace on the right -->
-  <path d="M 590 112 L 642 112 L 658 76 L 676 132 L 694 94 L 710 112 L 774 112 L 792 88 L 814 88"
-        stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 658 76 L 676 132 L 694 94"
-        stroke="#1f2328" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
-  <circle cx="658" cy="76" r="2.5" fill="#1f2328" fill-opacity="0.85"/>
-  <circle cx="814" cy="88" r="2.5" fill="#656d76"/>
+  <!-- Top bar -->
+  <circle cx="38" cy="40" r="4" fill="#1f2328"/>
+  <text x="52" y="44" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.06em">~/0xnarasimha</text>
+  <text x="822" y="44" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.05em">CACHYOS · HYPRLAND · NEOVIM</text>
 
-  <!-- Top metadata line -->
-  <circle cx="36" cy="36" r="3" fill="#1f2328"/>
-  <text x="48" y="40" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.06em">~/0xnarasimha</text>
-  <text x="824" y="40" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.04em">CACHYOS · HYPRLAND</text>
+  <!-- Subtle divider -->
+  <line x1="34" y1="64" x2="826" y2="64" stroke="#d0d7de" stroke-width="1"/>
 
-  <!-- Main identity -->
-  <text x="34" y="96" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.02em">Narasimha Reddy</text>
-  <text x="35" y="126" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Systems, Linux tooling &amp; AI / network security.</text>
+  <!-- Left hero identity -->
+  <text x="34" y="124" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.025em">Narasimha Reddy</text>
+  <text x="36" y="160" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5">Systems, Linux tooling &amp; AI / network security.</text>
 
-  <!-- Bottom subtle hairline tags -->
-  <text x="35" y="154" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">python · c · typescript · qml · raw sockets · agent security</text>
+  <!-- Monochrome stack pills -->
+  <rect x="36" y="186" width="76" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="74" y="204" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Python</text>
+
+  <rect x="120" y="186" width="44" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="142" y="204" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">C</text>
+
+  <rect x="172" y="186" width="56" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="200" y="204" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">C++</text>
+
+  <rect x="236" y="186" width="110" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="291" y="204" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Raw Sockets</text>
+
+  <rect x="354" y="186" width="128" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="418" y="204" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Agent Security</text>
+
+  <!-- Right subtle telemetry / signal card -->
+  <rect x="576" y="88" width="248" height="128" rx="8" fill="#f6f8fa" fill-opacity="0.85" stroke="#d0d7de"/>
+  <path d="M 600 156 L 642 156 L 660 118 L 680 182 L 698 138 L 716 156 L 774 156 L 792 132 L 806 132"
+        stroke="#d0d7de" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 660 118 L 680 182 L 698 138"
+        stroke="#1f2328" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <circle cx="660" cy="118" r="3" fill="#1f2328" fill-opacity="0.9"/>
+  <circle cx="806" cy="132" r="2.5" fill="#656d76"/>
+  <text x="596" y="112" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.06em">TELEMETRY // LOCAL</text>
+  <text x="596" y="202" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">AF_PACKET · SSH · POSIX</text>
 </svg>
