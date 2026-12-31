@@ -10,11 +10,11 @@ Building runtime guardrails for tool-using AI agents, terminal-native security t
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**sentinel-agent**](https://github.com/0xnarasimha/sentinel-agent) | Runtime firewall for AI agents — blocks prompt injection, exfiltration & destructive tool calls with a SHA-256 audit chain | `Python` `ONNX` |
-| [**mirage-sh**](https://github.com/0xnarasimha/mirage-sh) | Terminal-native SSH deception console with a two-host decoy shell, live scoring & paired SSH listener | `Python` `SSH` |
-| [**sentinel-X**](https://github.com/0xnarasimha/sentinel-X) | Linux raw-socket ARP spoofing & MITM defense daemon · *Yukthi National Hackathon Winner* | `Python` `Scapy` |
-| [**pitwall**](https://github.com/0xnarasimha/pitwall) | Monochrome Quickshell app launcher for Hyprland with an animated Interlagos circuit | `QML` `Wayland` |
-| [**myshell**](https://github.com/0xnarasimha/myshell) | Custom POSIX shell implementing `fork`/`execvp`, multi-stage pipes & background job reaping | `C` `Linux` |
+| [**sentinel&#8209;agent**](https://github.com/0xnarasimha/sentinel-agent) | Runtime firewall for AI agents — blocks prompt injection, exfiltration & destructive tool calls with a SHA&#8209;256 audit chain | <code>Python&nbsp;·&nbsp;ONNX</code> |
+| [**mirage&#8209;sh**](https://github.com/0xnarasimha/mirage-sh) | Terminal-native SSH deception console with a two-host decoy shell, live scoring & paired SSH listener | <code>Python&nbsp;·&nbsp;SSH</code> |
+| [**sentinel&#8209;X**](https://github.com/0xnarasimha/sentinel-X) | Linux raw-socket ARP spoofing & MITM defense daemon · *Yukthi National Hackathon Winner* | <code>Python&nbsp;·&nbsp;Scapy</code> |
+| [**pitwall**](https://github.com/0xnarasimha/pitwall) | Monochrome Quickshell app launcher for Hyprland with an animated Interlagos circuit | <code>QML&nbsp;·&nbsp;Wayland</code> |
+| [**myshell**](https://github.com/0xnarasimha/myshell) | Custom POSIX shell implementing `fork`/`execvp`, multi-stage pipes & background job reaping | <code>C&nbsp;·&nbsp;Linux</code> |
 
 ### Stack & Environment
 
